@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css selectors</title>
+    <style>
+        div {
+           /* Element selector */
+            background-color: blue;
+        }
+        /* class selector */
+        .red {
+            background-color: brown;
+        }
+ /* id selector */
+ #green{
+    background-color: green;
+ }
+ /* child selector */
+ div > p {
+    color: aqua;
+    background-color: blueviolet;
+ }
+ /* universal selector */
+ * {
+    margin: 0;
+    padding: 0;
+ }
+    </style>
+</head>
+<body>
+    <div>
+        i am a man
+        <p> i am a para inside div</p>
+    </div>
+<div class="red">
+    i am a very different person
+</div>
+<p id="green">u know i am very different person </p>
+
+    
+    
+</body>
+</html>
